@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harshit Vats's CSE103 developer portfolio at K.R. Mangalam University.">
+  <title>Harshit Vats | Developer Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f6f1;
+      --ink: #162b29;
+      --muted: #435754;
+      --accent: #07625b;
+      --line: #c7d5ce;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    main { width: min(100% - 3rem, 52rem); margin: 0 auto; }
+    header { padding: clamp(3rem, 9vw, 7rem) 0 2.5rem; border-bottom: 1px solid var(--line); }
+    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.06; letter-spacing: -.04em; }
+    h1 { font-size: clamp(3.4rem, 9vw, 6.75rem); margin: 0 0 .85rem; }
+    h2 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 .9rem; }
+    h3 { font-size: 1.25rem; margin: 0 0 .4rem; }
+    p { max-width: 58ch; margin: 0 0 .75rem; color: var(--muted); }
+    section { padding: 2rem 0; border-bottom: 1px solid var(--line); }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: .3rem; }
+    .meta { font-size: 1.08rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: .55rem; list-style: none; padding: 0; margin: 0; }
+    .skills li { border: 1px solid var(--line); border-radius: 1.4rem; padding: .3rem .85rem; }
+    article { border-left: .25rem solid var(--accent); background: #eaf0e9; padding: 1.2rem 1.35rem; }
+    footer { padding: 2rem 0 3rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Harshit Vats</h1>
+      <p class="meta">K.R. Mangalam University · B.Tech CSE (AI &amp; ML) · Batch 2026–2030</p>
+    </header>
+    <section aria-labelledby="about">
+      <h2 id="about">About Me</h2>
+      <p>I am a first-semester computer science student interested in Python, practical automation, and data science. I use this portfolio to document my progress through the CSE103 labs.</p>
+    </section>
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <ul class="skills">
+        <li>Python</li><li>Linux</li><li>Bash</li><li>Git &amp; GitHub</li><li>REST APIs</li><li>HTML &amp; CSS</li>
+      </ul>
+    </section>
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <article>
+        <h3>DeveloperPortfolio</h3>
+        <p>A CSE103 capstone covering Linux system documentation, Bash system reports and backups, REST API analysis, and a semester-wise learning roadmap.</p>
+        <a href="https://github.com/Blacdevil99/DeveloperPortfolio">View project on GitHub</a>
+      </article>
+    </section>
+    <footer>
+      <h2>Contact</h2>
+      <a href="https://github.com/Blacdevil99">GitHub profile</a> · <a href="Portfolio/resume.pdf">Resume PDF</a>
+    </footer>
+  </main>
+</body>
+</html>
